@@ -1,0 +1,306 @@
+\startpaper{I}{同一余商与短区间}{同一余商上的奇偶交叠与短区间均分}{对中央素数 $p$ 的补数 $H-p$，按一个短素因子带上的对数权取样。把余商固定后，在短乘数上对照一枚素数与两枚素数的乘积。两者的连续密度可以精确配平，质因子总数的奇偶性相反。本文给出不调用 GRH 的解析推导。在任意长度至少 $V_X^{11/5}$ 的短段中，对每个固定正数 $B$，除去比例为 $O_B((\log X)^{-B})$ 的例外后，奇、偶两部分各占总权超过 $0.01079$。更长的短段可得全带及固定标记层的渐近均分。对真素数对的推论另需一个反射项下界。}
+\phantomsection\label{first}
+\section{计数对象和量词}
+\common
+特别地，$D_H$ 只在补数有被标记的小素因子时非零。因此 $W>0$ 本身只说明能找到奇数层的合数补数。本文将算术估计与进入哥德巴赫问题所需的额外条件分开陈述。
+
+令 $L=\log X,\ \ell=\log L,\ v=\sqrt L/\ell^3,\ V=\exp v$，考察 $\mc I=(X,X+T]$。符号 $A,W,S$ 均按各自的 $H$ 取值。下列命题是本文拟证的解析结论，证明仍需独立复核。
+\begin{thm}[短段交叠]\label{I:main}
+对任意固定 $B>0$，当 $V^{11/5}\le T\le X$ 时，$\mc I$ 中除 $O_B(TL^{-B})$ 个偶数外，
+\begin{equation}\label{I:goal}
+ \frac{\min(W,A-W)}{A}\ge \frac{98}{9075}-o(1)>0.01079 .
+\end{equation}
+常数及充分大的起点可依赖 $B$。例外集允许随区间变化。
+\end{thm}
+\begin{thm}[较长短段中的均分]\label{I:half}
+若 $\exp(L^{2/3}\ell^{12})\le T\le X$，则在相同量级的例外集外，
+\begin{equation}\label{I:halfres}
+ \frac{|S|}{A}\ll \frac{L^{2/3}\ell^{10}}{\log T},
+ \qquad \frac WA=\frac12+O\left(\frac{L^{2/3}\ell^{10}}{\log T}\right).
+\end{equation}
+全带亦可换成固定的标记层 $N_{V_H}=j$ 或 $N_{V_H}\ge j$，其中 $j\ge1$ 固定，$N_y$ 数 $(y,y^2]$ 内不同的素因子。此时三项均按同一限制计数。
+\end{thm}
+\key{与既有问题的关系}Grimmelt [G] 直接研究短区间内能写成两素数之和的偶数。本篇首先研究有标记的合数补数，故区间较短并不自动改进 [G]。Hughes [H] 的移位素数比较在固定非零移位下陈述。这里移位 $H$ 本身变化，且需将乘法频率估计与真实素数端的抵消合用。我们不把固定移位定理按 $H$ 一致使用。
+
+\section{同一余商上的两种相反奇偶}
+先取 $T\le\sqrt X$。在段内冻结 $V$ 及 $f(m)=\td(m)\one{X/3<m<2X/3}$。实际窗与冻结窗相差 $O(T+1)$ 个整数。由 $\log V_H-\log V=O(T/X)$，两个筛端点各至多跨过一枚素数。全部受影响位置的总权为
+$O(L^2(T+X/V+1))=O_N(XL^{-N})$，对任一固定 $N$ 成立。对更长的段，在结束时分成长度与 $\sqrt X$ 同阶的子段即可。
+\subsection{构造与唯一性}
+置
+\[
+ Y_1=V^{11/5}\exp(-\sqrt v),\quad \mc D=(V^2,Y_1],\quad
+ t_d=\log d/v,\qquad \rho_1(t)=\log(t-1).
+\]
+取满足下列三条的正整数 $h$。其最小素因子大于 $V^{6/5}$，没有素因子在 $(V^2,V^{11/5}]$ 内，且
+\[
+ D'(h)=\sum_{\substack{V^{6/5}<r\le V^2\\r\mid h}}\td(r)>0.
+\]
+记 $\mc D_2$ 为 $\mc D$ 内的 $d=pq$，其中 $V<p<q$ 为素数，记 $\mc D_1=\mc D\cap\pr$。对每个合格的 $h$ 定义
+\begin{equation}\label{I:rows}
+ \begin{aligned}
+ B_h&=\sum_{d\in\mc D_2}(D'(h)+\log d)f(H-hd),\\
+ P_h&=\sum_{d\in\mc D_1}\rho_1(t_d)(D'(h)+\log d)f(H-hd).
+ \end{aligned}
+\end{equation}
+若 $d=pq$，则 $p,q\le V^{6/5}$，它们是 $hd$ 的全部早段素因子，且各出现一次。若 $d$ 为素数，它是 $hd$ 在 $(V^2,V^{11/5}]$ 内唯一的素因子，且只出现一次。两类位置不交，每一类的 $h,d$ 都可由 $n=hd$ 唯一恢复。早段两素数类恰好领取 $D_X(n)$。单素数类由 $D'(h)>(6/5)v$ 得
+\[
+ \rho_1(t_d)(D'(h)+\log d)
+ \le \log(6/5)\bigl(1+11/6\bigr)D'(h)<D'(h)=D_X(n).
+\]
+即使固定 $h$ 后才查看 $\Li(h)$，两边仍各有一类可用。因为两类位置分别具有 $\Li(h)$ 与 $-\Li(h)$ 两个符号，所以
+\begin{equation}\label{I:one}
+ \begin{aligned}
+ \min(W,A-W)&\ge\sum_h\min(B_h,P_h)-O_N(XL^{-N})\\
+ &=\sum_h B_h-E_+(H)-O_N(XL^{-N}),\qquad
+ E_+(H)=\sum_h (B_h-P_h)_+ .
+ \end{aligned}
+\end{equation}
+这里 $x_+=\max(x,0)$。绝对值和 $E_1=\sum_h|B_h-P_h|$ 是 $E_+$ 的上界。逐行取最小值一旦完成，便无需对 $\Li(h)$ 自身作平均。
+
+\subsection{为何采用这样的配重}
+固定 $x=pq$。将单素数密度记作 $\dd x/\log x$，按较小的一枚 $p$ 积分，双素数乘积的密度为
+\[
+ \dd x\int_V^{\sqrt x}\frac{\dd y}{y\log y\log(x/y)}
+ =\frac{\log(\log x/v-1)}{\log x}\dd x.
+\]
+故取 $\rho_1(t_d)$ 恰能消去两个连续主项。这个计算只决定权重。实际整数行的差由第 4 至 6 节控制。
+
+\section{非负质量的逐点计算}
+\begin{lem}[小素因子记录]\label{I:bv}
+在冻结窗内，取 $R\ge V^2$，$k=\lceil\ell^2\rceil$，$R^k\le X^{0.06}$。若 $F$ 只读取 $n$ 的素因子集合 $S_R=\{p\le R:p\mid n\}$，且 $|F(S_R)|\le L^{C}C_1^{|S_R|}$，则一致有
+\[
+ \sum_n f(H-n)F(S_R(n))=\frac X3\,\E F(\mathcal S)+O_N(XL^{-N}).
+\]
+随机集合 $\mathcal S$ 对各素数独立选取。若 $p\mid H$，命中概率为 $0$，否则为 $1/(p-1)$。这里 $C,C_1,N$ 固定。
+\end{lem}
+\begin{proof}
+在有限子集格上反演 $F(S)=\sum_{U\subseteq S}c_U$，有 $|c_U|\le L^C(1+C_1)^{|U|}$。截取 $|U|\le k$。
+由 $\sum_{p\le R}1/p\ll\ell$，命中至少 $k$ 个不同素数的整数至多 $O(X(C_2\ell)^k/k!)$。截断前后的函数均由固定次除数函数和对数幂控制，对尾部用 Cauchy 不等式及固定阶除数矩，费用小于任意负对数幂。独立模型中以相同阶乘矩及指数矩处理尾部。
+
+保留项模数 $q=\prod_{p\in U}p\le X^{.06}$。含 $p\mid H$ 的项为空，因为中央真素数不能等于该小素数。其余类使用普通 \bv{} 定理 [V]，主项为 $X/(3\varphi(q))$。加权误差可先取无权总误差的平方根，再以 $O(XL^2/q)$ 的平凡界与 $\sum_{q\le X}\tau(q)^{O(1)}/q\ll L^{O(1)}$ 控制另一半。素数幂的总误差为 $O(X^{.56+o(1)})$。恢复全部子集得证。
+\end{proof}
+由上引理与 Mertens 乘积，数 $n$ 不含 $p\le V$ 的概率为 $(1+o(1))e^{-\gamma}\ssg(H)/v$，原标记带内的期望对数权为 $(1+o(1))v$。删去 $p\mid H,\ p>V$ 所损的倒数和为 $O(L/V)$。于是逐个偶数有
+\begin{equation}\label{I:mass}
+ A\sim e^{-\gamma}M_H,\qquad
+ \frac{A_{N=j}}A\longrightarrow\frac{(\log 2)^{j-1}}{2(j-1)!}.
+\end{equation}
+后一式先选领取对数权的一枚，再令其余标记数为 $j-1$，其生成函数趋向 $\exp((z-1)\log2)$。固定尾层由取补得到。
+
+计算 $\sum_h B_h$。可先删去含重复大素因子的位置，个数 $O(X/V)$。在已经排除 $p\le V$ 的模型中，早段 $(V,V^{6/5}]$ 全空因子为 $5/6+o(1)$，改成恰有指定两枚 $p_1<p_2$ 时再乘 $\prod_i 1/(p_i-2)$。$(V^2,V^{11/5}]$ 的全空因子为 $10/11+o(1)$。晚标记带 $(V^{6/5},V^2]$ 非空的概率为 $2/5+o(1)$，其对数权除以 $v$ 的无条件期望为 $4/5+o(1)$。故令 $t=\log(p_1p_2)/v$ 后，晚带给出的期望权为 $(4+2t)/5+o(1)$。
+
+当 $2<t<11/5$，早段两枚的极限密度为 $\tfrac12\int_1^{t-1}\dd u/(u(t-u))=\log(t-1)/t$。上端收缩 $1/\sqrt v$ 的损失为 $o(1)$，可先以固定端点夹逼。代入 $x=t-2$ 得
+\begin{equation}\label{I:coef}
+ \begin{aligned}
+ \frac{\sum_h B_h}{A}
+ &=\frac{10}{33}\int_0^{1/5}\frac{4+x}{2+x}\log(1+x)\dd x+o(1)\\
+ &\ge\frac{10}{33}\frac{21}{11}
+       \left(\frac1{50}-\frac1{750}\right)+o(1)
+ =\frac{98}{9075}+o(1).
+ \end{aligned}
+\end{equation}
+只用了 $(4+x)/(2+x)\ge21/11$ 和 $\log(1+x)\ge x-x^2/2$。这个下界对每个 $H$ 成立，尚未处理 $E_+(H)$。
+
+
+\section{伸缩平方和与小分母以外的频率}
+设 $D\le T\le\sqrt X$，$D$ 和 $T/D$ 都快于任意固定对数幂，$R_0=X/D$。这里的 $D$ 是倍长块下端，与标记权 $D_H$ 不同。取 $|\alpha_d|\le L^{C_0}$，支于 $D\le d<2D$，令
+\[
+ P_{a,q}(t)=\sum_d\alpha_d \e(ad/q)d^{-1/2+it},\qquad \e(z)=\exp(2\pi iz).
+\]
+在任一给定频率上限 $U_0$ 下，称下式为乘子条件。各 $N,C$ 都是固定数。
+\begin{equation}\label{I:mult}
+ \max_{q\le L^C,\ a\bmod q,\ |t|\le U_0}|P_{a,q}(t)|\ll_{N,C}\sqrt D L^{-N}.
+\end{equation}
+\begin{lem}[伸缩估计]\label{I:dil}
+令 $0<c_1<c_2$ 固定。若 \eqn{I:mult} 对 $U_0=X^2$ 成立，则对段内固定、有限支撑的 $f$，
+\begin{equation}\label{I:norm}
+ \sum_{H\in\mc I\cap\mathbb Z}\sum_{c_1 R_0\le h\le c_2 R_0}
+ \abs{\sum_d\alpha_df(H-hd)}^2\ll_N TD L^{-N}\sum_m |f(m)|^2 .
+\end{equation}
+若 $f$ 是本文的冻结素数权、$D\ge V/2$ 且 $\alpha_d$ 仅支持在 $R_V(d)=1$ 上，令 $U=\exp(L^{.69})$。只要求 $U_0=U$，则左侧仍为 $O_N(TDXL^{-N})$。
+\end{lem}
+\subsection{小弧估计及其量词}
+写 $\widehat f(\alpha)=\sum_m f(m)\e(-m\alpha)$。在 $q\le L^{C_1}$ 的既约分数 $b/q$ 周围，以半宽 $\sigma=L^{C_1}/T$ 作光滑截断，内圈为 $1$，外至 $2\sigma$ 为 $0$。各弧互不相交。剩余部分称小弧，记圆周距整数的距离为 $\|\cdot\|$。
+
+若段中点为 $H_c$，以非负权 $2(\sin(\pi x)/(\pi x))^2$，$x=(H-H_c)/(2T)$，将 $H$ 和延至所有整数。此权在段上至少为 $1$，离散 Fourier 变换支于 $\|\alpha-\beta\|\le 1/T$ 且为 $O(T)$。展开平方后先对 $h$ 求几何级数，提出 $O(TL^{2C_0})$ 后核的绝对值不超过常数乘
+\[
+ K(\alpha,\beta)=\one{\|\alpha-\beta\|\le 1/T}
+ \sum_{d,d'\asymp D}\min\{C_2R_0,\|d\alpha-d'\beta\|^{-1}\}.
+\]
+此处 $d,d'$ 只在上述倍长块内。取 $\delta=L^{-B_0}$，$B_0>N+2C_0+6$，$\rho_0=8D/(\delta T)$。固定小弧上的 $\alpha$。若 $\|(d-d')\alpha\|>\rho_0$，每对的 $\beta$ 积分为 $O(1/(T\rho_0))$，总计 $O(\delta D)$。其余每对作一次线性换元，费用为 $O(L/D)$。
+
+满足 $|r|\le D,\ \|r\alpha\|\le\rho_0$ 的整数只有 $O(\delta D)$ 个。否则由相邻两项可取 $1\le q\ll1/\delta$，使 $b_0=\|q\alpha\|\le2\rho_0$。若 $b_0=0$ 已在大弧。否则按 $r\bmod q$ 分组，步长为 $\pm b_0$。每组跨过 $O(1+Db_0/q)$ 个整数邻域，每个邻域容纳 $O(1+\rho_0/b_0)$ 项。共为 $O(D\rho_0+q+q\rho_0/b_0)$。因 $\rho_0=o(\delta)$ 且 $q=o(\delta D)$，必有 $b_0\ll q\rho_0/(\delta D)$，从而 $\|\alpha-b/q\|\ll\delta^{-2}/T$。取 $C_1=3B_0+10$ 即得矛盾。
+
+因此近对角有 $O(\delta D^2)$ 对，积分 $\ll\delta DL$。另一方向相同，用 $2|uv|\le |u|^2+|v|^2$ 和 Parseval 得所需小弧界。
+\caution{例外从何而来}产生窄核 $\|\alpha-\beta\|\le1/T$ 的步骤使用了对 $H$ 求和。若先把 $H$ 固定，此处没有等价的窄核。
+
+\subsection{大弧的乘法变换}
+固定一条大弧和一个 $H$。取 $\psi$ 光滑紧支于正半轴，在 $[c_1,2c_2]$ 为 $1$；取 $\nu$ 为上文截断函数。置
+\[
+ g(x)=\psi(x/X)\int\widehat f(b/q+s)\nu(s/\sigma)\e((H-x)s)\dd s .
+\]
+由 Plancherel，$\|g\|_2\ll\|f\|_2$，$\|g'\|_2\ll(\sigma+X^{-1})\|f\|_2$。
+在 $h\equiv a\bmod q$ 上，除单位相位外，大弧读数为 $G_a(h)=\sum_d\alpha_d\e(-abd/q)g(dh)$。用 $\mc M g(t)=\int_0^\infty g(x)x^{-1/2-it}\dd x$，得到
+\[
+ \mc M G_a(t)=P_{-ab,q}(t)\mc M g(t),\qquad
+ \|1_{|t|>U_1}\mc M g\|_2\ll U_1^{-1}\|xg'+g/2\|_2 .
+\]
+当 $U_1=X^2$ 时，尾部可对 $P$ 用平凡界 $O(\sqrt D L^{C_0})$。在其余部分用 \eqn{I:mult}。于是对任意 $N_1$，
+\[
+ \|G_a\|_2\ll_{N_1}\sqrt D L^{-N_1}\|f\|_2,\quad
+ \|G'_a\|_2\ll\sqrt D L^{C_0}D(\sigma+X^{-1})\|f\|_2 .
+\]
+在 $[h,h+1]$ 上把 $|G_a(h)|^2$ 与积分比较，得到
+$\sum_{h\ge1}|G_a(h)|^2\le\|G_a\|_2^2+2\|G_a\|_2\|G'_a\|_2$。
+由 $D/T\le1$，选 $N_1$ 充分大以支付弧和类的固定对数幂数目，即得引理第一部分。
+
+\section{真素数端对高频的补偿}
+\subsection{乘子大值集合}
+对引理第二部分，令 $U_1=X^{1.01}$。对任意固定 $A_1>0$，
+\begin{equation}\label{I:large}
+ \operatorname{meas}\{ |t|\le U_1: |P_{a,q}(t)|>\sqrt D L^{-A_1}\}
+ \le\exp\big(O_{A_1,C_0}(\sqrt L\,\ell^4)\big).
+\end{equation}
+事实上取 $k=\lceil1.01L/\log D\rceil$，$N_0=(2D)^k\le X^2$。把 $P_{a,q}^k$ 展开为 $\sum_{j\le N_0}c_j j^{it}$。由粗筛条件，$\Omega(j)\le2L/v$，将带编号的素因子放入 $k$ 个位置，至多有 $k^{2L/v}$ 个表示。因此
+\[
+ \sum_j|c_j|^2\le k^{2L/v}\left(\sum_d|\alpha_d|^2/d\right)^k
+ \le\exp\big(O_{C_0}(\sqrt L\,\ell^4)\big).
+\]
+积分展开后利用 $1/|\log(i/j)|\le N_0/|i-j|$，所得界为 $O((U_1+N_0\log(2N_0))\sum|c_j|^2)$。除以 $D^kL^{-2A_1k}$ 便得 \eqn{I:large}。这里没有把固定阶除数矩的常数外推到增长的 $k$。
+
+\subsection{平移对数相位}
+对任意实数 $A_0,\xi$ 和 $U\le|t|\le U_1$，有
+\begin{equation}\label{I:phase}
+ \abs{\sum_m f(m)\e(\xi m)\psi((A_0-m)/X)(A_0-m)^{-1/2-it}}
+ \ll_\psi\sqrt X\exp(-cL^{.69}).
+\end{equation}
+负幂只在 $A_0-m>0$ 时取值。支撑保证 $A_0\asymp A_0-m\asymp X$。提出 $X^{-1/2}$ 以分部求和去掉光滑振幅。把 $\td$ 换成 von Mangoldt 函数 $\Lambda$，未归一的代价为 $O(\sqrt X L^2)$。
+
+下面给出所用差分界。在长度至多 $M_1$ 的区间上，若 $|F''|\asymp\mu>0$，指数和为 $O(M_1\sqrt\mu+\mu^{-1/2})$。这可由 $F'$ 单调，将它距整数不超过 $\sqrt\mu$ 的部分直接计数，其余逐段用一阶导数界得到。若 $|F'''|\asymp R_1/M_1^3$，$1\ll R_1\ll M_1^3$，取差分长度 $K\asymp M_1/R_1^{1/3}$，对差分和用上式，平方除以 $M_1^2$ 后得到
+\[
+ \ll K^{-1}+\frac1K\sum_{j\le K}
+ \left(\sqrt{jR_1/M_1^3}+\frac1{M_1\sqrt{jR_1/M_1^3}}\right).
+\]
+故和的绝对值 $\ll M_1((R_1/M_1^3)^{1/6}+R_1^{-1/6})$。
+
+令下标 $\le,>$ 表示在 $X^{1/10}$ 处截断，使用
+\[
+ \Lambda=\Lambda_{\le}+\mu_{\le}*\log-\mu_{\le}*\Lambda_{\le}*1
+              +\mu_>*\Lambda_>*1 .
+\]
+第一项在窗外。中间两项取短因子 $s\le X^{.2}$，长因子 $l\asymp M_1=X/s$。相位为 $\xi sl-t\log(A_0-sl)/(2\pi)$，二阶导数的绝对值 $\asymp |t|/M_1^2$。相对节省因子 $O(\sqrt{|t|}/M_1+|t|^{-1/2})$ 足以吸收对数损失。
+
+末项合并 $\Lambda_>*1$，分成 $m_1\asymp M_1,n\asymp N_1$ 的块，较长者为 $m_1$。有 $M_1N_1\asymp X$，$M_1\gg\sqrt X$，$N_1\gg X^{.1}$，系数至多 $O(L)$。对 $m_1$ 用 Cauchy，展开 $n,n'$。近对角 $|n-n'|\le N_1 U^{-1/2}$ 有 $O(N_1^2U^{-1/2}+N_1)$ 对。其余置 $R_1=|t||n-n'|/N_1$。相位差的三阶导数的绝对值是
+\[
+ \frac{|t|}{\pi}\abs{\left(\frac{n}{A_0-m_1n}\right)^3
+                 -\left(\frac{n'}{A_0-m_1n'}\right)^3}\asymp R_1/M_1^3 .
+\]
+线性相位已经消去，比较常数由 $u/(A_0-m_1u)$ 的导数 $A_0/(A_0-m_1u)^2\asymp1/X$ 给出。两支撑的交集是区间。此时 $R_1\gg U^{1/2}$ 且 $R_1/M_1^3\ll X^{-.49}$。三阶界、Cauchy 和倍长段求和给出 \eqn{I:phase}。
+
+\subsection{完成伸缩估计}
+取 $K(y)=\int\nu(s/\sigma)\e(-ys)\dd s$，光滑性使 $\|K\|_1=O(1)$。在 $\mc M g$ 中展平 $\widehat f$，令 $y=x+m-H$。内和恰为 \eqn{I:phase}，其中 $A_0=H+y,\ \xi=-b/q$。故中频 $U<|t|\le U_1$ 上 $\abs{\mc M g(t)}\ll\sqrt X\exp(-cL^{.69})$。在 \eqn{I:large} 的集合内乘子用平凡界，平方积分代价
+\[
+ \ll DX L^{2C_0}\exp\big(O(\sqrt L\,\ell^4)-2c L^{.69}\big).
+\]
+此量小于任意负对数幂乘 $DX$。其余中频由乘子阈值控制，低频用 \eqn{I:mult}，高于 $U_1$ 的尾部由导数得到 $O(X^{-.01}\sqrt X L^{O(1)})$ 的二范数。沿用第 4 节的整数采样，证毕引理 \ref{I:dil}。
+
+
+\section{低频配平与短段交叠的证明}
+设 $\chi$ 为模 $q\le L^C$ 的特征，$P\ge V/2,\ P\le2X$，$J_0\subset[P,2P]$ 为任意区间。对 $|t|\le2U$，所需的带扭素数定理为
+\begin{equation}\label{I:pnt}
+ \sum_{p\in J_0}\chi(p)p^{it}
+  =\id_{\chi=\chi_0}\int_{J_0}y^{it}\frac{\dd y}{\log y}
+       +O_{C,N}(P L^{-N}).
+\end{equation}
+\key{一致性的依据}取 $\eta=c_0 L^{-.46}\ell^{-1/3}$。由 Khale [K] 的零点自由区及低高度的经典零点自由区，对可能的实零用 Siegel 界并取 $C\epsilon<1/3$，在 $\Re s\ge1-10\eta,\ |\Im s|\le20U$ 排除零点。主特征的极点单独取出。对 $q=1,2$ 可从固定较大主模去掉有限 Euler 因子。以 $1+2\eta+i\tau$ 为中心取半径 $8\eta$ 的圆盘。主特征用 $(s-1)L(s,\chi)/(s+1)$，其余用 $L(s,\chi)$。圆盘上 $|L|$ 去极点后至多为 $L^{O_C(1)}$，这由 [K] 式 (2.4) 的 Hurwitz zeta 界、$\eta^{3/2}\log(20U)\ll1$ 与低高度截和得到。中心的解析对数由 Euler 乘积取为 $O_C(\ell)$。依次用 Borel--Carathéodory 和 Cauchy 估计，得去主极点的对数导数在 $\Re s\ge1-\eta$ 的所需内带至多为 $L^{O_C(1)}$。
+
+对 $-L'/L(s-it,\chi)$ 在 $1+1/L$ 截高 $6U$，半整数端点 $z\asymp P$ 的 Perron 误差为 $O(PL^{O(1)}/U)$。移到 $1-\eta$ 后主特征留数为 $z^{1+it}/(1+it)$，余项 $\ll PL^{O_C(1)}(U^{-1}+P^{-\eta})$。由于 $\eta\log(V/2)\gg L^{.04}/\ell^{10/3}$，可省任意固定对数幂。移除素数幂，再对 $1/\log y$ 作分部求和得到 \eqn{I:pnt}。这一步先把振荡吸收到级数的虚部，避免对 $y^{it}$ 直接求导。
+
+令 $a_d=\id_{\mc D_2}(d)-\rho_1(t_d)\id_{\mc D_1}(d)$，在 $\mc D$ 外取零。在每个倍长块中，$a_d$ 与 $a_d\log d$ 满足引理 \ref{I:dil} 第二部分的乘子条件。事实上支撑与小模数互素，可在单位群上将加性相位展开成特征，总代价至多 $q$。对双素数项先固定较小一枚，用 \eqn{I:pnt} 处理另一枚，再交换积分与求和处理较小一枚。每个变量的许可范围都是区间，按倍长段分解后尺度之积 $\asymp D$。振荡已经包含在 \eqn{I:pnt} 内，余下的 $(D/d)^{1/2}$ 及对数权只有固定对数幂的变差。非主特征无连续项，主特征两份连续项由第 2 节的密度恒等式相消。
+
+由于 $T/D\gg\exp(\sqrt v)$，可以应用伸缩估计。在块内 $h\asymp X/D$ 且 $D'(h)\le L+O(1)$。对 $h$ 用 Cauchy，最后合并 $O(L)$ 个块，得
+\begin{equation}\label{I:E}
+ \sum_{H\in\mc I\cap\mathbb Z}\left(\sum_h|B_h-P_h|\right)^2
+ \ll_N T X^2 L^{-N}.
+\end{equation}
+取 $N>B+4$，除 $O_B(TL^{-B})$ 个整数外有 $E_+(H)\le E_1(H)\le X/L^2$。因 $A\gg X$，将 \eqn{I:one} 与 \eqn{I:coef} 代入得 \eqn{I:goal}。$T>\sqrt X$ 时取长度介于 $\sqrt X/2$ 和 $\sqrt X$ 的子段，最后一段并入相邻段后均分，局部起点的对数与 $L$ 同阶。由此证明命题 \ref{I:main}。
+
+\section{更长短段中的整带与固定层}
+本节改用引理 \ref{I:dil} 第一部分，因而容许同一段内预先固定的另一端。我们仍对 $f$ 取真实素数权，以计算漏掉的质量。以下只需 $T\le\sqrt X$，并记
+\[
+ Y_2=\exp(L^{2/3}\ell^2),\qquad \log Z=\frac{\log T}{10\ell^4},\quad
+ k=\lceil\ell^2\rceil,\qquad E=Z^k .
+\]
+由命题 \ref{I:half} 的起点，$V^2<Y_2<Z<E$，且 $2E/T$ 比任意固定对数负幂都小。
+
+\subsection{带标记的乘法频率}
+记 $S_d=\{p\in(V,V^2]:p\mid d,\ p\in\pr\}$，取任意 $|b(S_d)|\le L^{C_2}$。对 $D\ge Y_2/2$，$\alpha_d=\Li(d)R_V(d)b(S_d)$ 限制在一个倍长块的任意子区间时满足 \eqn{I:mult}，频率可至 $2X^2$。在单位群上展开加性相位后，对应的未截断 Dirichlet 级数为
+\[
+ \frac{L(2s,\chi^2)}{L(s,\chi)}
+ \prod_{p\le V^2}(1+\chi(p)p^{-s})
+ \sum_{S\subseteq(V,V^2]\cap\pr} b(S)
+     \prod_{p\in S}\frac{-\chi(p)p^{-s}}{1+\chi(p)p^{-s}} .
+\]
+此式在 $\Re s>1$ 先按每枚素数的全部正次幂求和。用第 6 节同一圆盘论证，将高度改成 $3X^5$ 并取 $\eta=c L^{-2/3}\ell^{-1/3}$，得 $1/L(s,\chi)\ll L^{O_C(1)}$ 于内带；主极点处按延拓解释。因 $\eta\log V=o(1)$，有限乘积与有限和的绝对值都是固定对数幂。用截高 $X^5$ 的 Perron 公式移线，半整数端点误差 $\ll D X^{-5}L^{O(1)}$，竖边 $\ll DL^{O(1)}\exp(-\eta\log D)$。$\eta\log D\gg \ell^{5/3}$ 给出所需节省。最后对 $d^{-1/2}$ 分部求和。
+
+\subsection{唯一小因子部分与漏量}
+令 $n_Z=\prod_{p\le Z}p^{v_p(n)}$。选光滑 $0\le g_0\le1$，在 $[0,1]$ 为 $1$，在 $[2,\infty)$ 为零。用
+\[
+ C(n)=\sum_{\substack{e\mid n,\ e\ge Y_2\\P^-(n/e)>Z}}\ \sum_{b\mid n/e}\mu(b)g_0(eb/E)
+\]
+代替 $1$。令 $d=eb$。对 $n_Z\ge Y_2$，内层反演正是 $\sum_{b\mid d/n_Z}\mu(b)$，故 $C(n)=g_0(n_Z/E)$。对 $n_Z<Y_2$，有
+\[
+ |C(n)|\le\prod_{\substack{Z<p\le2E\\p\mid n}}(2v_p(n)+1)\le\tau(n)^2 .
+\]
+以下用 $D_X(n)f(H-n)$ 归一化取期望，允许同时限制固定层。剔除平方因子及命中超过 $k$ 枚 $p\le2E$ 的位置，按引理 \ref{I:bv} 的阶乘尾及固定除数矩，其费用省任意对数幂。余下 $n_Z\le E$。若 $n_Z<Y_2$ 则 $(Y_2,Z]$ 完全空缺。对 $|1-C(n)|$ 可用两倍空缺指标乘 $3^{\omega_{(Z,2E]}(n)}$ 作上界。因 $(2E)^k\le X^{.06}$，引理 \ref{I:bv} 给出
+\[
+ \E|1-C(n)|\ll
+ \prod_{\substack{Y_2<p\le Z\\p\nmid H}}\left(1-\frac1{p-1}\right)
+ \prod_{\substack{Z<p\le2E\\p\nmid H}}\left(1+\frac2{p-1}\right)+O_N(L^{-N})
+ \ll\frac{L^{2/3}\ell^{10}}{\log T}.
+\]
+末步用 $(\log Y_2/\log Z)(\log(2E)/\log Z)^2$。原标记区和两段测试区互不相交。
+
+\subsection{有符号部分}
+插入 $C(n)$ 后的和精确等于
+\[
+ \widetilde S(H)=\sum_{P^-(u)>Z}\Li(u)\sum_{b\mid u}\mu(b)
+ \sum_{Y_2\le e\le2E}\Li(e)D_X(e)g_0(eb/E)f(H-ue).
+\]
+这里 $u=n/e$，全部标记只落在 $e$ 上。不能再要求 $P^+(e)\le Z$，否则会改变上面的 Dirichlet 级数。在 $\log(eb/E)$ 上光滑反演 $g_0$，可在 $-\log E$ 左侧加光滑截断。所得 Fourier 核的绝对值 $\ll_j L(1+|t|)^{-j}$。$|t|>X$ 的部分可忽略。其余对 $e$ 分块，短端带 $e^{it}$（这里 $e$ 指整数变量），长端的系数模长至多 $\tau(u)$。由 Cauchy 及 \eqn{I:norm}，固定块和频率的均方至多
+\[
+ \ll_N (X/D)L^3\,TDL^{-N}\|f\|_2^2\ll TX^2 L^{5-N}.
+\]
+先合并所有频率和倍长块，再取例外集。故除 $O_B(TL^{-B})$ 个偶数外，$|\widetilde S|\le XL^{-2}$。合并漏量和冻结误差，得命题 \ref{I:half}。其中固定层的归一分母由 \eqn{I:mass} 给出，未使用随 $H$ 增长的层号。
+
+\section{反射分支与单个偶数所需的界}
+取 $P=\exp(v_H/(\log\log H)^4)$，$C_P(t)=R_P(t)\prod_{p\le P}(1-1/p)^{-1}$，$X_P=\td-C_P$。定义
+\begin{equation}\label{I:Z}
+ Z_*=\sum_{n\in I_H}X_P(m)\big(X_P(n)+\Li(n)D_H(n)\big).
+\end{equation}
+使用内部反射核查稿 [R] 第 2 节的估计，即两类和 $\sum\td(m)C_P(n)$、$\sum C_P(m)C_P(n)$ 均为 $M_H+o(M_H)$，且 $\sum C_P(m)\Li(n)D_H(n)=o(M_H)$。前两式由小素数容斥和普通 \bv{} 定理给出。后一式需 Liouville 函数在小模数上的平均分布 [S]，将两边的小素数记录分别截到 $2\lceil(\log\log H)^2\rceil$ 阶，提出 $n$ 上的除数，用完全乘性保留余因子的符号。与 $H$ 不互素的筛因子先转到另一端。该输入与短段交叠的频率估计分开使用。展开 \eqn{I:Z} 得
+\begin{equation}\label{I:bridge}
+ G=M_H+Z_*-A+2W+o(M_H).
+\end{equation}
+在 $Z_*\ge-.45M_H$ 的分支，临界值为
+\[
+ w_c=\tfrac12(1-.55e^\gamma)=.01020508505\ldots .
+\]
+在命题 \ref{I:main} 的例外集外，$G/M_H\ge .55-e^{-\gamma}(1-2\cdot.01079)+o(1)>.00065$。而对单个中心，\eqn{I:one} 与 \eqn{I:coef} 给出
+\begin{equation}\label{I:only}
+ E_+(H)\le .00058A(H),\quad Z_*\ge-.45M_H
+ \quad\Longrightarrow\quad G(H)>0\qquad(H\ \text{充分大}).
+\end{equation}
+这里按 $X=H-1$ 取冻结参数。$98/9075-w_c=.0005938130\ldots$，留有固定正余量。$Z_*$ 本身含素数相关，不能把它的下界当作独立已知事实。
+
+\caution{尚未证明的两点}式 \eqn{I:E} 允许单个 $H$ 有 $E_+(H)\asymp A(H)$，因为对每个固定 $B$ 都有 $V^{11/5}/L^B\to\infty$。此外 $Z_*<-.45M_H$ 时上面的数值推论不适用。即使将 \eqn{I:only} 的第一项逐点证明，也还缺少后一分支。式 \eqn{I:halfres} 中的均分只在较长短段的例外集外成立。
+
+\section*{参考文献与核验}
+\begingroup\small
+\refitem{G}{L. Grimmelt，\pref{https://arxiv.org/pdf/1910.05187}{Goldbach Numbers in Short Intervals — A Nonnegative Model Approach}，定理 1.1。}
+\refitem{H}{S. D. Hughes，\pref{https://arxiv.org/abs/2612.15815}{Two-point Chowla and multiplicative functions at shifted primes}，预印本，2026。}
+\refitem{K}{T. Khale，\pref{https://arxiv.org/pdf/2210.06457}{An explicit Vinogradov--Korobov zero-free region for Dirichlet $L$-functions}，定理 1.1 及式 (2.3)、(2.4)。}
+\refitem{V}{R. C. Vaughan，\pref{https://personal.science.psu.edu/rcv4/Bombieri.pdf}{Bombieri 定理讲义}，最大端点形式。}
+\refitem{S}{X. Shao，\pref{https://msp.org/ant/2017/11-4/ant-v11-n4-p06-p.pdf}{关于 Liouville 函数分布的表述}，第 961 页。}
+\refitem{R}{内部稿《第二次泊松与原标记分支的独立核查》§2。本文主体据《任意短段上的伸缩算子与原标记奇偶均分》及《真素数端的高频估计与原带内的同余商奇偶交叠》重排。}
+\key{检查范围}\texttt{RoughOverlap.lean} 处理逐行选择、两侧下界、配重及数字推论。它没有验证素数定理的一致性、伸缩估计、反射余项或例外集结论。复核时宜先检查式 \eqn{I:norm} 的小弧积分、\eqn{I:phase} 的参数一致性以及 \eqn{I:pnt} 的移线。
+\par\endgroup

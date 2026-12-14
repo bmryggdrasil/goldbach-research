@@ -1,0 +1,27 @@
+# Research Milestones & Contribution Layout / 阶段里程碑与扩展规范
+
+## Milestones / 阶段记录
+
+### `2026-12-14` — Phase 1 Checkpoint v1.0 (`Goldbach_1214`)
+
+- Archived three standalone English drafts (`papers/english/paper-A.pdf`, `paper-B.pdf`, `paper-D.pdf`) covering:
+  - **Paper A**: One-sided short intervals of length $0.64\log^2 H$ (with $0.82\log^2 H$ hand-calculation and $0.60\log^2 H$ refinement) and uniform arithmetic progressions under RH / Dirichlet GRH.
+  - **Paper B**: Unconditional explicit forcing bounds ($22.3\%$ / $21.4\%$ over $\le 40{,}000$ regions) and double-composite divisor correlations.
+  - **Paper D**: Same-scale overlap pruning for parity of shifted primes at roughness $V = \exp(\sqrt{\log H}/(\log\log H)^3)$.
+- Archived the 24-page Chinese compiled volume (`papers/chinese/Goldbach_1214.pdf`), individual PDFs (`paper-I/II/III.pdf`), and full XeLaTeX source (`tex/goldbach-1214/`).
+- Archived Lean 4.36.0 finite lemmas (`verification/lean/RoughOverlap.lean`, `MixedRowTransfer.lean`) and Python exact rational certificate (`verification/python/check_constants.py`).
+- Preserved all 12 supporting working notes verbatim in `notes/2026-12-14/supporting/`.
+
+---
+
+## Conventions for Future Updates / 后续扩展规范
+
+When adding new milestones to this repository:
+
+1. **Compiled manuscripts**: Add new PDFs to `papers/english/` or `papers/chinese/` (or versioned tags via Git releases rather than duplicating old PDFs across folders).
+2. **LaTeX sources**: Place each self-contained paper or volume source in its own subdirectory under `tex/<slug>/`.
+3. **Verification artifacts**:
+   - Add new Lean modules under `verification/lean/` (if expanding into a full Lake project later, promote `lakefile.toml` + `lean-toolchain` to the repo root or `verification/lean/`).
+   - Add self-contained rational/numeric certificate scripts under `verification/python/` with recorded logs.
+4. **Working notes**: Archive dated research notes under `notes/YYYY-MM-DD/` so historical records never overwrite active manuscripts.
+5. **Audit discipline**: Update `VERIFICATION.md` and regenerate `SHA256SUMS.txt` on every milestone commit, keeping machine-checked statements strictly separated from paper analytic claims.

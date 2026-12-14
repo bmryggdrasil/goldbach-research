@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+RoughOverlap.lean  SHA256 A4D9DDABEEDE2A202E5647E03821030D14F45A438B3F2B9454C9453996FABC5D
+'RoughOverlap.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughOverlap.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughOverlap.ownWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughOverlap.momentRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughOverlap.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoughOverlap.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+MixedRowTransfer.lean  SHA256 EC510619BCC81A304051440D537EA2A8B231753C2A7BEA286605283D1045DA01
+'MixedRowTransfer.magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedRowTransfer.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedRowTransfer.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedRowTransfer.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0

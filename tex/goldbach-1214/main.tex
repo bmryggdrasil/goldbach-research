@@ -1,0 +1,31 @@
+\documentclass[a4paper,UTF8,fontset=fandol,11pt]{ctexart}
+\input{preamble}
+\begin{document}
+\pdfbookmark[0]{卷首与结果索引}{overview}
+\noindent{\large\sffamily\bfseries\color{sea}解析数论 \quad / \quad 第一阶段研究论文集 \hfill 2026 年 12 月 14 日}\par
+\vspace{11mm}
+\noindent{\fontsize{25}{34}\selectfont\bfseries\color{ink}哥德巴赫补数的奇偶性\\与同一余商上的计数估计}\par
+\vspace{4mm}
+\noindent{\large\color{mid}短区间中的交叠、单个偶数的必要条件与改权模型}\par
+\vspace{5mm}
+\noindent{\color{sea}\rule{\linewidth}{1pt}}\par
+\key{问题}给定偶数 $H$，能否保证在 $(H/3,2H/3)$ 中找到素数 $p$，使 $H-p$ 也为素数？
+若对每个充分大的偶数都能做到，便足以完成第一阶段。三篇文章研究其中三个可分开核验的问题。
+\bigskip
+
+\newcommand{\entry}[4]{\noindent\begin{minipage}{.09\linewidth}\raggedright{\Large\color{sea}\bfseries #1}\end{minipage}%
+\begin{minipage}{.90\linewidth}\noindent{\large\bfseries\color{ink}\hyperref[#2]{#3}}\hfill{\color{mid}第 \pageref{#2} 页}\par
+\smallskip\noindent #4\end{minipage}\par\bigskip}
+\entry{I}{first}{同一余商上的奇偶交叠与短区间均分}{固定同一余商，比较单素数与双素数乘数。原权的奇、偶两部分在短段中几乎处处各占至少 $1.079\%$。文中给出推导及其对一支反射条件的推论。}
+\entry{II}{second}{固定偶数下的真素数与高因子层反向相关}{若中央素数对缺失且反射项不太负，异常应在同一个偶数的许多余商尺度出现。结论依赖整行估计及低层容量界，列出逐项要求。}
+\entry{III}{third}{超平方根素因子对奇偶改权的检验}{在真实整数位置上比较一类非负权和单位权。推导补偿所需的费用，检验一份具体的半长补偿构造，并标明仍可自由调整的范围。}
+\entry{附}{scope}{既有论文、外部结果与核验范围}{区分邻近偶数、指定偶数和几乎所有偶数。说明旧稿 A、B、D 能提供哪些输入，以及为何例外实零分支不能计作实际覆盖。}
+\noindent{\color{sea}\rule{\linewidth}{.55pt}}\par
+\caution{结论边界}所有解析推导均为内部初稿。第一篇的短段估计允许孤立例外，第二篇导出必要条件，第三篇只检验指定权族。三者合用仍未得到逐偶数正性。文中列明已核对的有限代数和仍待复核的解析输入。
+\par\medskip
+\noindent{\small\color{mid}版本 1.0 \quad · \quad 作者署名待定 \quad · \quad 本地保密稿 \quad · \quad 公式按篇独立编号}
+\input{I}
+\input{II}
+\input{III}
+\input{scope}
+\end{document}

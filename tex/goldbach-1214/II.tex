@@ -1,0 +1,217 @@
+\startpaper{II}{逐偶数的反向相关}{固定偶数下的真素数与高因子层反向相关}{对每个假设中央素数对缺失的偶数，研究异常如何分布于它自己的余商。给定反射分支、低层绝对容量与一项整行估计，我们证明真素数行和至少五因子行之间的反号交叠必须达到 $(.0016738-o(1))A$。进一步给定逐行上筛，可将异常限制到同一偶数的正比例对数区间。结论是必要条件，整行估计、低层容量与逐行上筛作为显式输入保留。}
+\phantomsection\label{second}
+\section{反例所需的偏差}
+\common
+以下固定 $H$，简记 $V=V_H,\ v=v_H,\ L=\log H,\ \ell=\log L$。取 $P_0=\exp(v/\ell^4)$，$C_{P_0}=R_{P_0}\prod_{p\le P_0}(1-1/p)^{-1}$，$X_0=\td-C_{P_0}$。定义
+\[
+ Z_*=\sum_{n\in I_H} X_0(m)(X_0(n)+D_H(n)\Li(n)).
+\]
+由反射展开 [R, §2] 所用的两项主项和一项有符号误差，取
+$A\sim e^{-\gamma}M_H$ 与 $G=M_H+Z_*-S+o(M_H)$。在本篇考察的分支
+\begin{equation}\label{II:failure}
+ G=0,\qquad Z_*\ge-.45M_H
+ \quad\Longrightarrow\quad S/A\ge .55e^\gamma-o(1)>.9795898-o(1).
+\end{equation}
+$G=0$ 仅表示中央窗空缺。任一没有哥德巴赫表示的偶数必有中央窗空缺，逆命题未用到。
+
+\section{允许核验的解析输入}
+设 $z=H^{1/\ell^4}$。在 $I_H$ 上取 $P(m)=\td(m)$，对平方自由且 $P^-(m)>z$ 的合数，令
+\[
+ B(m)=(\log m)C(m)\one{2\le\Omega(m)\le4},\quad
+ Y(m)=(\log m)C(m)\one{\Omega(m)\ge5}.
+\]
+不合格处及窗外补零。$C$ 是固定规则给出的实核，允许有符号。$B,Y$ 的字母在本篇只表示因子层，和第一篇的两素数乘数行不同。下列归约对满足输入的任意核有效。内部稿 [R] 式 (J) 的候选是 $C^\ddagger=C^\flat+U+T+V'_4$，其中四因子修正依赖已固定的短筛次序。
+\begin{hyp}[容量与整行估计]\label{II:hyp}
+假设 $|P+B+Y|\ll L^{C_1}\tau(m)^{C_1}$，并有
+\begin{equation}\label{II:cap}
+ \sum_{n\in I_H}D_H(n)|B(H-n)|\le(.9779+o(1))A.
+\end{equation}
+取 $f=P+B+Y$。设 $\mathscr B$ 在 $(1/3,2/3)$ 外为零，上确界和总变差至多为 $L^{O(1)}$，$0\le b_0\le1$。令
+\begin{equation}\label{II:row}
+ \begin{split}
+ E(u)&=\sum_{V<r\le V^2}\td(r)
+   [f(H-ur)-b_0\mathscr B(1-ur/H)],\\
+ \sum_{P^-(u)>V}|E(u)|&\ll_N HL^{-N}\qquad(N>0\text{ 固定}).
+ \end{split}
+\end{equation}
+这里 $\mathscr B,b_0$ 可随 $H$ 变化，在同一个 $H$ 内共用。
+\end{hyp}
+\key{输入来源和单位}下表来自 [R, §§7--8] 的内部积分上界，三行均按同一个 $A$ 归一。右列为表格再向上放宽后的数字，留出固定核选参余量。
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+核 $C^\ddagger$ 在不同因子层上的绝对费用 & 上界系数\\ \midrule
+二因子 & .539244\\
+三因子（双命中由核内抵消） & .435779\\
+四因子 & .002811\\ \midrule
+三项相加 & .977834\\
+最终采用的上界 & .977900\\ \bottomrule
+\end{tabular}
+\end{center}
+这些数值没有给出 $S/A$ 的上界。式 \eqn{II:cap} 只限制另一端 $m$ 的低层费用。[R] 的核还要求 $Y(m)\ne0$ 时 $P^+(m)<H^{.4377}$。若该支撑性质成立，以下所有 $Y$ 行自动限于这个更窄的范围。
+
+\section{把一份原权分给同一整数的全部表示}
+取 $c=.01,\ \kappa=c/65536$，设 $\mc A=(H^\kappa,H^c]\cap\pr$，
+$\mc P=(\exp(\max(2v,\ell^{40})),z]\cap\pr$。记
+\[
+ T(q)=\sum_{\substack{p\in\mc A\\p\mid q}}\log p,\qquad
+ K(q)=\#\{s\in\mc P:s\mid q\}.
+\]
+令 $\mc D$ 包含 $1$ 以及由至多 $\ell^2$ 枚不同 $\mc P$ 内素数组成的乘积，置
+\[
+ l_a=2^{-\omega(a)},\qquad e_H=\frac{\sum_{a\in\mc D}\Li(a)l_a/a}{\sum_{a\in\mc D}l_a/a},
+ \qquad c_a=l_a(\Li(a)-e_H).
+\]
+则 $a\le H^{1/\ell^2}$，$\sum c_a/a=0$。去除阶数上限的误差受 $\sum_{j>\ell^2}(C\ell)^j/j!$ 控制。将两和写成 Euler 乘积，$e_H=(1+o(1))\exp(-\sum_{s\in\mc P}1/s)=o(1)$。
+
+只取 $P^-(h)>V$ 且 $t_h=\log(H/h)\in[(\kappa+3/\ell^2)L,cL]$。对任一函数 $g$ 定义
+\begin{equation}\label{II:rows}
+ \begin{aligned}
+ F_g(h)&=\sum_{a,r,p}c_a(\log r)(\log p)\,g(H-harp),\\
+ U_g(h)&=\sum_{a,r,p}|c_a|(\log r)(\log p)\,|g(H-harp)|,\qquad
+ w_h=\frac{2^{-K(h)}}{T(h)+t_h}.
+ \end{aligned}
+\end{equation}
+和取 $a\in\mc D$、$V<r\le V^2$ 的素数、$p\in\mc A$，且 $harp\in I_H$。对固定的 $h,a,r$，$p$ 的中央窗完全落在 $\mc A$ 的大小范围。本文用全部合格行，不需随机选择窗口。
+\begin{lem}[不重复计权]\label{II:cover}
+写 $\mathcal R(n)=\sum_{n=harp} w_h l_a(\log r)(\log p)$，则 $0\le\mathcal R(n)\le D_H(n)$。此外
+\begin{equation}\label{II:R}
+ \begin{aligned}
+ \sum_n\td(H-n)\abs{\mathcal R(n)-D_H(n)\one{T(n)>0}}&=o(A),\\
+ \sum_{T(n)=0}\td(H-n)D_H(n)&\le(.000016+o(1))A.
+ \end{aligned}
+\end{equation}
+这里及以下 $n$ 均在中央窗中。
+\end{lem}
+\begin{proof}
+固定 $r,p$。可选的 $a$ 至多 $2^{K(n)}$ 个，且 $2^{-K(h)}l_a\le2^{-K(n)}$。又 $T(h)\ge T(n)-\log p$，$t_h\ge\log p$，故总和至多为 $\log r\log p/T(n)$。再对 $r,p$ 求和得逐点界。无合格 $p$ 时总和为零。
+
+对 $N_{\mc A}=\#\{p\in\mc A:p\mid n\}$，以 $\td(H-n)D_H(n)/A$ 为概率。逐一指定 $j\le48$ 枚互异素数并对其余小素因子作容斥，模数至多 $H^{.48+o(1)}$。普通 \bv{} 定理 [V] 给
+$\E\binom{N_{\mc A}}j=(\log65536)^j/j!+o(1)$。细节是将原标记和筛除位按子集反演，截至 $2\lceil\ell^2\rceil+1$ 阶。高阶尾受阶乘矩与固定阶除数矩控制，含 $p\mid H$ 的指定因子不命中，其他各付 $1/(p-1)$。偶阶 Bonferroni 界和交错级数余项给
+\[
+ \limsup_{H\to\infty}\Pr(T(n)=0)
+ \le 1/65536+(\log65536)^{49}/49!<.000016.
+\]
+同样的一阶矩可删去指数落在 $(\kappa,\kappa+4/\ell^2]$ 或 $[c-2/\ell^2,c]$ 的位置，质量为 $o(A)$。平方因子和 $K(n)>\ell^2$ 的费用由粗筛和阶乘尾吸收。其余 $T(n)>0$ 的位置上，对每个 $r,p$ 和每个合法子集都可取 $h=n/(arp)$。此时 $2^{-K(h)}l_a=2^{-K(n)}$，分母为 $T(n)+\log(Hra/n)=T(n)(1+O_\kappa(\ell^{-2}))$。加回所有表示即得第一式。
+\end{proof}
+
+
+\section{从行估计到反向相关}
+\begin{thm}[反号交叠]\label{II:opp}
+在输入 \ref{II:hyp} 及 \eqn{II:failure} 的前提下，记 $x=F_P(h), y=F_Y(h), b=F_B(h), u=U_B(h)$。则
+\begin{align}
+ \sum_h w_h\one{xy<0}\min(|x|,|y|)&\ge(.0016738-o(1))A,\label{II:opp1}\\
+ -\sum_h w_h\frac{xy}{|x|+u}&\ge(.0008369-o(1))A.\label{II:opp2}
+\end{align}
+分母为零的项取零。两端比较使用相同的余商 $h$，对应的原始整数可以不同。
+\end{thm}
+\begin{proof}
+先把 $u'=hap$ 代入 \eqn{II:row}。必须先保留 $r$ 的完整和再取绝对值。表示次数至多为 $\tau(u')^2$，其余费用至多固定对数幂。由 $f$ 的固定阶除数界合并 $n=u'r$，再用两端的固定除数矩，得 $\sum_{u'}\tau(u')^4 |E(u')|\ll HL^{O(1)}$。与 \eqn{II:row} 用 Cauchy 可吸收上述重数。此处仅计 $P^-(u')>V$。
+
+对背景项先固定 $h,a,r$，写 $X'=H/(har)$。由行号端点，$X'/3>H^\kappa$ 且 $2X'/3<H^c$。素数定理和分部求和给
+\[
+ \sum_{p\in\mc A}\td(p)\mathscr B(1-p/X')
+ =X'\int_{1/3}^{2/3}\mathscr B(1-t)\dd t+O_N(X'L^{-N}).
+\]
+乘上 $c_a$ 并求和，主项由 $\sum c_a/a=0$ 精确消失。余项只付各轴的调和和及固定对数幂。故 $\sum w_h|x+b+y|=o(A)$。另一方面
+$\Li(harp)=\Li(h)\Li(a)$，引理 \ref{II:cover} 和 $e_H=o(1)$ 给出
+\[
+ \begin{aligned}
+ \sum w_h|x|&\ge S-(.000016+o(1))A,\\
+ \sum w_h u&\le(1+|e_H|)\sum D_H(n)|B(H-n)|\le(.9779+o(1))A.
+ \end{aligned}
+\]
+令 $\epsilon_h=x+b+y$，由 $|b|\le u$ 逐行有
+\[
+ \begin{aligned}
+ \one{xy<0}\min(|x|,|y|)&\ge |x|-u-|\epsilon_h|,\\
+ -\frac{xy}{|x|+u}&\ge
+ \frac{|x|-u}{2}+\frac{(|x|-u)^2}{2(|x|+u)}-|\epsilon_h|.
+ \end{aligned}
+\]
+第一式右端若为正，$y=-x-b+\epsilon_h$ 必与 $x$ 异号。第二式由 $xb\ge-|x|u$ 展开。求和并代入 $.9795898-.000016-.9779=.0016738$，得两式。
+\end{proof}
+
+\section{异常需要分布在多少个尺度}
+本节另外明确需要的输入。置
+\[
+ J_h=\frac{\ssg(H)H}{3h}\sum_{a\in\mc D}\frac{l_a}{a}
+                   \sum_{V<r\le V^2}\frac{\td(r)}r .
+\]
+星号表示在 \eqn{II:rows} 增加 $(har,H)=1$。$P$ 端这个条件自动成立，因为中央素数 $m$ 若也整除 $H$，只能 $H=2m$，此时 $n=m$ 与 $n=harp$ 矛盾。其余端删除的总误差为 $o(A)$，由共用一枚大于 $V$ 的因子的位置数 $O(HL/V)$、逐点不增重及固定除数矩得到。
+
+\begin{hyp}[行上界，见内部推导 {[M, §7]}]\label{II:up}
+对每个合格的 $h$ 和充分小的固定 $\sigma>0$，
+\[
+ U_P(h)\le(4/\kappa+o(1))J_h,\quad U_Y^*(h)\ll J_h,\quad
+ U^*_{Y\one{P^-\le H^\sigma}}(h)\ll(\sigma+o(1))J_h .
+\]
+这里最后一式的 $\sigma$ 系数一致有界。前两式已经足以得出下节前的分散结论。
+\end{hyp}
+在 [M] 中第一式对固定的 $har$ 以 $p$ 为素数变量，筛 $H-harp$。另两式要求将高层核分解成固定阶的乘积权，控制含小因子的位置。它们并非式 \eqn{II:row} 的形式推论。
+
+由 $p$ 轴的素数定理和逐点不增重，$\sum w_h J_h\le(1+o(1))A$。此处用到 $\ssg(H)\sum_{n\in I_H}D_H(n)\sim A$。对长度为 $1$ 的任意实区间 $J'$，还有
+\begin{equation}\label{II:cell}
+ \sum_{t_h\in J'}w_h J_h\ll_\kappa A/L .
+\end{equation}
+事实上 $\sum_{a}l_a/a\le\prod_{p\in\mc P}(1+1/(2p))$，$\sum_r\td(r)/r\ll v$，行分母至少 $\kappa L$。对 $h$ 在单位对数段内用偶阶容斥，$p\le V$ 必筛，$\mc P$ 内每枚以概率 $1/2$ 筛去，得
+\[
+ \sum_{t_h\in J'}\frac{R_V(h)2^{-K(h)}}h
+ \ll \frac1v\prod_{p\in\mc P}\left(1-\frac1{2p}\right).
+\]
+可补满单位段再上筛。截到 $2\lceil\ell^2\rceil$ 阶时模数为 $H^{O(1/\ell^2)}$，舍入费用相对可忽略，两乘积之积不超过 $1$。
+
+\begin{cor}[不能集中于少数行]
+在上述前提下，$F_P F_Y^*<0$ 的行满足
+\[
+ \sum_{h:\,F_PF_Y^*<0}w_hJ_h\ge (\kappa\cdot.0016738/4-o(1))A
+ >6.3\cdot10^{-11}A.
+\]
+这样的行必须在同一个 $H$ 上命中 $\gg\log H$ 个互不重叠的单位对数格。
+\end{cor}
+\begin{proof}
+在 \eqn{II:opp1} 中改用星号，误差为 $o(A)$，再用 $\min(|x|,|y|)\le U_P(h)$ 与式 \eqn{II:cell}。此结论按参照权 $w_hJ_h$ 加总，不对行数作无权比例断言。
+\end{proof}
+
+\section{去掉依赖观测值的归一分母}
+令 $C_0=27000000>4/\kappa$，$M_0=2^{38}$，$Y_\sigma=Y\one{P^->H^\sigma}$，记 $x_h=F_P(h)/(C_0J_h)$，$y_h=F^*_{Y_\sigma}(h)/J_h$。于是 $|x_h|\le1$ 且 $|y_h|\ll1$。记 $\mathcal T_j(\cos\theta)=\cos(j\theta)$。
+\begin{thm}[一个有限阶检验]
+在输入 \ref{II:hyp}、\ref{II:up} 及式 \eqn{II:failure} 下可先固定充分小的 $\sigma>0$，使
+\begin{equation}\label{II:cheby}
+ \max_{\substack{1\le j<M_0\\j\ {\rm odd}}}
+ \frac1A\abs{\sum_h w_hJ_h\mathcal T_j(x_h)y_h}>.000050 .
+\end{equation}
+\end{thm}
+\begin{proof}
+令 $q_M$ 为符号函数与 Fejér 核在余弦坐标中的卷积，即
+\[
+ q_M(u)=\frac4\pi\sum_{\substack{1\le j<M\\j\ {\rm odd}}}
+ (-1)^{(j-1)/2}(1-j/M)\frac{\mathcal T_j(u)}j .
+\]
+归一核非负，$|q_M|\le1$。当 $u=\cos\theta$ 且 $|s|<|u|$ 时 $\cos(\theta-s)$ 与 $u$ 同号。用 $\sin(|s|/2)\ge|s|/\pi$ 控制核尾，得 $u q_M(u)\ge |u|-2\pi/M$。将 $q_{M_0}(x_h)$ 乘入 $x+b+y=\epsilon_h$，合计给出
+\[
+ -\sum_h w_hJ_h q_{M_0}(x_h)y_h
+ \ge \left(.0016738-\frac{2\pi C_0}{M_0}-O(\sigma)-o(1)\right)A .
+\]
+有 $2\pi C_0/M_0<.000618$。取截尾代价小于 $.00004A$，右侧对充分大的 $H$ 超过 $.001A$。展开系数绝对和 $\le(4/\pi)(1+\tfrac12\log M_0)<19$，故有 \eqn{II:cheby}。
+\end{proof}
+对达到该下界的同一个 $j$ 选定总和方向。每格除以本格 $\sum w_hJ_h$，空格读作零。低于 $.000025$ 的格合计至多 $(.000025+o(1))A$，而任一格绝对费用 $\ll A/L$，所以同方向的异常也须出现在 $\gg L$ 个格。次数很大且固定，本推论不建议逐个穷举。
+
+\section{反向检验及证明边界}
+由整行关系仍有
+\[
+ -\sum_h w_h\frac{xy}{|x|+u}
+ =\sum_h w_h\frac{x^2+xb}{|x|+u}+o(A).
+\]
+因此若只用同一关系去掉 $y$，困难回到真素数行平方及其低层交叉项。一个归一化的代数例子是令每行
+$x=s,\ b=-.9779s,\ u=.9779,\ y=-.0221s$，其中 $s=\pm1$。各行残差为零，交叠量超过必要门槛。此例没有实现全部真实整数的一致性，作用仅为检验代数推论的区分能力。
+
+对式 \eqn{II:opp2} 左侧取得逐偶数的 $.00083A$ 上界就足以排除所讨论的分支。另一条充分途径是对 \eqn{II:cheby} 中全部奇阶取得不超过 $.000050$ 的上界。两项均未证。第一篇的例外集估计不能直接给出固定 $H$ 上的多尺度上界。
+
+\section*{参考文献与核验}
+\begingroup\small
+\refitem{R}{内部稿《第二次泊松与原标记分支的独立核查》§§2、7--9。核的具体公式见 (J)，数值上包络见 §8，整行背景见 (L)。}
+\refitem{M}{内部稿《同一余商整行压缩与真素数对五因子以上的反向相关》§§2--8。本文取全部合格行，未调用随机抽窗的增强结论。}
+\refitem{V}{R. C. Vaughan，\pref{https://personal.science.psu.edu/rcv4/Bombieri.pdf}{Bombieri 定理讲义}。}
+\key{核验边界}\texttt{MixedRowTransfer.lean} 涵盖两条逐行不等式、非负有限加权求和及常数。内部数值表使用的是已选定的核。尚须逐条独立检查两次 Poisson 求和、谱大筛参数、式 \eqn{II:row} 的背景变差以及输入 \ref{II:up} 的一致性。
+\par\endgroup

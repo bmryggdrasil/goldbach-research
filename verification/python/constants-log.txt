@@ -1,0 +1,6 @@
+I. mass 98/9075 branch margin 1640767/2500000000
+I. margin assuming E_plus/A <= .00058 before o(1) 6808529/453750000000
+II. rounded layer sum 488917/500000 forced overlap 8369/5000000 forced signed product 8369/10000000
+I-II. finite row tests 10985
+III. tested centers, min exponent gap 1/1000
+PASS. Finite checks only.
