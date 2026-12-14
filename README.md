@@ -22,6 +22,8 @@ goldbach-research/
 ├── verification/                # 机械核验与精确计算证书
 │   ├── lean/                    # Lean 4.36.0 有限命题源码与核验日志
 │   └── python/                  # 纯标准库有理数常数证书与运行日志
+├── literature/                  # 哥德巴赫猜想与解析数论文献综述及核查知识库
+│   └── classic-survey/          # Waves 1–10 精选文献库（194 篇核查摘要 + 4 篇排雷 + 17 份验算脚本 + 离线 CLI）
 └── notes/                       # 按日期归档的工作底稿、审计笔记与原始清单
     └── 2026-12-14/
         ├── README.orig.md       # 2026-12-14 打包版原始说明
@@ -86,6 +88,21 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error paper-I.tex
 latexmk -xelatex -interaction=nonstopmode -halt-on-error paper-II.tex
 latexmk -xelatex -interaction=nonstopmode -halt-on-error paper-III.tex
 ```
+
+---
+
+## Curated Literature & Verification Knowledge Base / 精选文献与前沿工具库
+
+[`literature/classic-survey/`](literature/classic-survey/) archives our **Waves 1–10** curated literature knowledge base (synced from [`goldbach-proofs-resources/goldbach-grh-circle-toolkit@403a441`](https://github.com/goldbach-proofs-resources/goldbach-grh-circle-toolkit/tree/403a441/docs/literature), MIT-licensed original summaries & scripts, strict third-party copyright isolation):
+
+- **Clickable Full Catalog / 可点击总目录**：[`literature/classic-survey/CATALOG.md`](literature/classic-survey/CATALOG.md)（**194 篇**已通过 8 项纸笔核查的文献 = **98 篇经典支柱与专著** + **96 篇前沿预印本/显式界/Lean 4 工具仓**，另含 **4 篇**隔离排雷台账 `rejected.d/`）。
+- **Reproducible Pen-and-Paper Audit Scripts / 17 份纯标准库验算脚本**：[`literature/classic-survey/checks/README.md`](literature/classic-survey/checks/README.md)（零第三方依赖、零网络访问）。
+- **Offline CLI Query & Gate / 离线检索与一致性校验**：
+  ```bash
+  python literature/classic-survey/scripts/lit_index.py --stats
+  python literature/classic-survey/scripts/lit_index.py --track classic --domain sieve-theory --brief
+  python literature/classic-survey/scripts/check_literature.py
+  ```
 
 ---
 

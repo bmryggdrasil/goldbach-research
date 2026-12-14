@@ -34,6 +34,16 @@ Run locally via:
 python verification/python/check_constants.py
 ```
 
+### Curated Literature Audit Scripts (`literature/classic-survey/`)
+
+[`literature/classic-survey/`](literature/classic-survey/) includes **17** standalone Python 3 standard-library check scripts (`checks/verify_batch_*.py`, zero network/third-party dependencies) backing the pen-and-paper audit records across Waves 1–10, together with the offline consistency gate:
+
+```bash
+python literature/classic-survey/scripts/check_literature.py
+```
+
+All 17 verification scripts and `check_literature.py` exited `0` on the `2026-12-14` snapshot. These scripts validate specific algebraic identities, jump-point scans, explicit-constant comparisons, and published-errata counterexamples cited in the literature digests; they do **not** establish the binary Goldbach conjecture.
+
 ---
 
 ## 3. Paper Analytic Derivations & External Inputs

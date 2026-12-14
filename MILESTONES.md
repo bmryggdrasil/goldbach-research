@@ -2,6 +2,13 @@
 
 ## Milestones / 阶段记录
 
+### `2026-12-14` — Curated Literature Knowledge Base Snapshot (`literature/classic-survey/`)
+
+- Added dedicated second-level folder [`literature/classic-survey/`](literature/classic-survey/) archiving the **Waves 1–10** curated Goldbach & analytic number theory literature knowledge base (synced from `goldbach-proofs-resources/goldbach-grh-circle-toolkit@403a441`):
+  - **194 audited entries** (`98` classic/monograph pillars + `96` frontier preprints, explicit bounds, and Lean 4 toolkits) with 1:1 L1 JSON shards (`index.d/`) and L2 Chinese structured digests + 8-item pen-and-paper checklists (`digests/`), plus a clickable [`CATALOG.md`](literature/classic-survey/CATALOG.md).
+  - **4 quarantined entries** (`rejected.d/`) recording fatal-error or withdrawn preprints to prevent duplicate effort.
+  - **17 pure-stdlib Python verification scripts** (`checks/verify_batch_*.py`) and **4 standalone offline CLIs** (`scripts/lit_index.py`, `check_literature.py`, `lit_dedup.py`, `lit_fetch.py`), all tested with exit code `0` and `0` broken relative links.
+
 ### `2026-12-14` — Phase 1 Checkpoint v1.0 (`Goldbach_1214`)
 
 - Archived three standalone English drafts (`papers/english/paper-A.pdf`, `paper-B.pdf`, `paper-D.pdf`) covering:
@@ -24,4 +31,5 @@ When adding new milestones to this repository:
    - Add new Lean modules under `verification/lean/` (if expanding into a full Lake project later, promote `lakefile.toml` + `lean-toolchain` to the repo root or `verification/lean/`).
    - Add self-contained rational/numeric certificate scripts under `verification/python/` with recorded logs.
 4. **Working notes**: Archive dated research notes under `notes/YYYY-MM-DD/` so historical records never overwrite active manuscripts.
-5. **Audit discipline**: Update `VERIFICATION.md` and regenerate `SHA256SUMS.txt` on every milestone commit, keeping machine-checked statements strictly separated from paper analytic claims.
+5. **Curated literature & reference surveys**: Store self-contained literature libraries and audit summaries in dedicated second-level directories under `literature/<slug>/` (e.g., `literature/classic-survey/`), keeping third-party copyrighted PDFs out of Git.
+6. **Audit discipline**: Update `VERIFICATION.md` and regenerate `SHA256SUMS.txt` on every milestone commit, keeping machine-checked statements strictly separated from paper analytic claims.
