@@ -1,6 +1,6 @@
 # 哥德巴赫补数的奇偶性与同一余商上的计数估计
 
-2026 年 12 月 14 日 · 内部初稿 1.0 · 未公开
+2026 年 12 月 14 日 · 阶段初稿 1.0（已归档至公开研究仓库）
 
 [24 页中文合订本](Goldbach_1214.pdf) 包含三篇文章、既有研究 A / B / D 的衔接、公开文献对照和核验边界。封面目录可点击。最值得独立查证的是第一篇的解析估计。尚无逐个充分大偶数的证明。
 
@@ -33,4 +33,4 @@
 
 主文件是 [main.tex](main.tex)。安装带 ctex 与 Fandol 字体的 TeX Live 后，在本目录用 latexmk -xelatex -interaction=nonstopmode -halt-on-error main.tex 编译。分篇入口是 paper-I.tex、paper-II.tex、paper-III.tex，正文分别在 I.tex、II.tex、III.tex，共用 preamble.tex。主文件另读 scope.tex。本次用 TeX Live 2025 和 XeLaTeX 生成。
 
-交接压缩包附有 supporting/ 中的关键原始笔记和 prior/ 中的 A、B、D 三份英文 PDF。原始笔记属写作依据，保留历史符号及对其他本地文件的引用，未收录完整工作区、Lean 工具链或所有历史依赖。原始稿与本次成稿的定位和符号差异以本次成稿中的定义为准。仅供本地保存及私人复核。
+交接压缩包附有 supporting/ 中的关键原始笔记和 prior/ 中的 A、B、D 三份英文 PDF。原始笔记属写作依据，保留历史符号及对其他本地文件的引用，未收录完整工作区、Lean 工具链或所有历史依赖。原始稿与本次成稿的定位和符号差异以本次成稿中的定义为准。
