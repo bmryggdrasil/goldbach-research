@@ -2,6 +2,13 @@
 
 ## Milestones / 阶段记录
 
+### `2026-12-14` — Wave 11 Literature Expansion & Manuscript Audit Sync (`literature/classic-survey/`)
+
+- Synced **Wave 11** (`+20` audited entries, `+2` pure-stdlib check scripts with `258` real assertions, upstream `goldbach-proofs-resources/goldbach-grh-circle-toolkit@4695525`), bringing [`literature/classic-survey/`](literature/classic-survey/) to **214 audited entries** (`108` classic + `106` frontier) + **4 quarantined entries** + **19 verification scripts**:
+  - **10 classic pillars** (`verify_batch_11a.py`, 103 asserts): Hadamard (1896), Selberg (1943), Jutila (1977), Iwaniec (1978), Bombieri–Iwaniec (1986), Heath-Brown (1992), Perelli–Pintz (1993), Friedlander–Iwaniec (1998), Baker–Harman–Pintz (2001), Bettin–Chandee (2018).
+  - **4 live-audited 2025–2026 arXiv preprints** + **6 unified & audited entries for Papers A/B/D and Papers I/II/III** (attributed to Mengruan Bai / 白梦阮, `zhuyf58@mail2.sysu.edu.cn`, `verify_batch_11b.py`, 155 asserts).
+- Corrected Paper B external-dependency attribution in `README.md` and `VERIFICATION.md` (Lichtman `arXiv:2309.08522` + Iwaniec linear sieve + 4th-moment Kloosterman; Bettin–Chandee is used in Paper III) and added author attribution in `README.md`.
+
 ### `2026-12-14` — Curated Literature Knowledge Base Snapshot (`literature/classic-survey/`)
 
 - Added dedicated second-level folder [`literature/classic-survey/`](literature/classic-survey/) archiving the **Waves 1–10** curated Goldbach & analytic number theory literature knowledge base (synced from `goldbach-proofs-resources/goldbach-grh-circle-toolkit@403a441`):
